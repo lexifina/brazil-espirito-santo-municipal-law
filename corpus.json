@@ -1,0 +1,21 @@
+{
+ "corpus": "br/espirito-santo/municipal/acts",
+ "path": "brazil/espirito-santo/municipal/acts",
+ "acts": 14,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Espírito Santo (SAPL)",
+ "name": "Espírito Santo: municipal chambers",
+ "code": "BR-ES-MUNICIPAL",
+ "language": "pt",
+ "coverage": "14 acts, 14 dated versions from 2021-04-06 to 2022-12-14; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2021-04-06",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Espírito Santo (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
